@@ -453,10 +453,60 @@
     {
       "src": "ios/1024.png",
       "sizes": "1024x1024"
+    },
+    {
+      "src": "hsr-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "start_url": "/thsr-app/",
   "display": "standalone",
   "theme_color": "#DD5500",
-  "background_color": "#ffffff"
+  "background_color": "#ffffff",
+  "id": "/thsr-app/",
+  "scope": "/thsr-app/",
+  "description": "查詢台灣高鐵班次、停靠站與自由座人潮資訊。",
+  "shortcuts": [
+    {
+      "name": "高鐵時刻表",
+      "short_name": "時刻表",
+      "description": "查詢高鐵班次與停靠站",
+      "url": "/thsr-app/",
+      "icons": [
+        {
+          "src": "android/launchericon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "臺鐵轉乘指南",
+      "short_name": "轉乘指南",
+      "description": "查看新竹與台南轉乘資訊",
+      "url": "/thsr-app/?tab=transfer",
+      "icons": [
+        {
+          "src": "android/launchericon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "自由座人潮",
+      "short_name": "人潮資訊",
+      "description": "查看各站自由座人潮燈號",
+      "url": "/thsr-app/?tab=crowd",
+      "icons": [
+        {
+          "src": "android/launchericon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
 }
