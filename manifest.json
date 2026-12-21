@@ -463,7 +463,7 @@
   ],
   "start_url": "/thsr-app/",
   "display": "standalone",
-  "theme_color": "#DD5500",
+  "theme_color": "#f06000",
   "background_color": "#ffffff",
   "id": "/thsr-app/",
   "scope": "/thsr-app/",
