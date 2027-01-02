@@ -11,23 +11,23 @@
   <link rel="canonical" href="https://linyencheng.github.io/thsr-app/" />
 
   <!-- SEO Meta Tags -->
-  <title>2027 高鐵時刻表與臺鐵支線轉乘查詢：即時班次、內灣線／六家線／沙崙線接駁 (THSR)</title>
-  <meta name="description" content="2027 最新台灣高鐵時刻表與臺鐵支線轉乘查詢工具。即時掌握高鐵車次、到站時間與停靠站，並提供高鐵新竹（六家線／內灣線竹中轉乘）與高鐵台南（沙崙線）最佳轉乘班次、候車時間與平日假日行駛資訊。">
-  <meta name="keywords" content="高鐵時刻表, 高鐵班次查詢, 高鐵轉乘, 六家線時刻表, 內灣線時刻表, 沙崙線時刻表, 高鐵新竹轉乘內灣線, 竹中轉乘, 高鐵到站時間, 台灣高鐵時刻表, THSR">
+  <title>2027 高鐵時刻表查詢｜南下・北上班次、即時到站、臺鐵轉乘與訂票連結 (THSR)</title>
+  <meta name="description" content="2027 最新台灣高鐵時刻表查詢工具，支援南下與北上班次、各站到站時間、自由座人潮與官方訂票連結。免下載安裝即可當作高鐵時刻表查詢 App 使用（支援 PWA 離線查詢），並提供高鐵新竹（六家線／內灣線竹中轉乘）與高鐵台南（沙崙線）臺鐵接駁時刻。">
+  <meta name="keywords" content="高鐵時刻表, 高鐵時刻表查詢, 高鐵時刻表南下, 高鐵時刻表北上, 高鐵時刻表 2027, 高鐵時刻表訂票, 高鐵時刻表查詢app, 台灣高鐵時刻表, 高鐵轉乘, 六家線時刻表, 內灣線時刻表, 沙崙線時刻表, THSR">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_TW" />
   <meta property="og:site_name" content="台灣高鐵時刻表與轉乘快速查詢" />
   <meta property="og:url" content="https://linyencheng.github.io/thsr-app/" />
-  <meta property="og:title" content="2027 高鐵時刻表與臺鐵支線轉乘查詢：即時班次與接駁時間" />
-  <meta property="og:description" content="2027 最新台灣高鐵時刻表查詢，支援北上南下班次、到站時間，以及高鐵新竹（內灣／六家線）與高鐵台南（沙崙線）臺鐵轉乘建議。" />
+  <meta property="og:title" content="2027 高鐵時刻表查詢｜南下・北上班次、臺鐵轉乘與訂票連結" />
+  <meta property="og:description" content="2027 最新高鐵時刻表查詢，支援南下北上班次、到站時間、官方訂票連結與 PWA 離線查詢 App，並整合新竹（內灣／六家線）與台南（沙崙線）臺鐵轉乘。" />
   <meta property="og:image" content="https://linyencheng.github.io/thsr-app/hsr.png" />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:title" content="2027 高鐵時刻表與臺鐵支線轉乘查詢 (THSR)" />
-  <meta property="twitter:description" content="快速查詢台灣高鐵班次、到站時間，以及內灣線、六家線、沙崙線臺鐵轉乘接駁建議。" />
+  <meta property="twitter:title" content="2027 高鐵時刻表查詢｜南下・北上班次與臺鐵轉乘 (THSR)" />
+  <meta property="twitter:description" content="快速查詢 2027 台灣高鐵南下北上班次、到站時間、訂票連結，免下載安裝支援 PWA 離線查詢，並提供內灣線、六家線、沙崙線轉乘建議。" />
   <meta property="twitter:image" content="https://linyencheng.github.io/thsr-app/hsr.png" />
 
   <!-- Manifest -->
@@ -44,10 +44,11 @@
       "@graph": [
         {
           "@type": "WebApplication",
-          "name": "台灣高鐵時刻表與臺鐵支線轉乘查詢",
+          "name": "2027 台灣高鐵時刻表查詢與臺鐵支線轉乘",
+          "alternateName": ["高鐵時刻表查詢", "高鐵時刻表 2027", "高鐵時刻表查詢 App"],
           "url": "https://linyencheng.github.io/thsr-app/",
           "inLanguage": "zh-Hant",
-          "description": "提供 2027 最新台灣高鐵時刻表、班次查詢、到站時間，以及高鐵新竹站（六家線、內灣線竹中轉乘）與高鐵台南站（沙崙線）臺鐵接駁轉乘規劃與支線時刻表。",
+          "description": "提供 2027 最新台灣高鐵時刻表查詢（南下、北上班次與到站時間）、自由座人潮與官方訂票連結，免下載安裝支援 PWA 離線查詢，並整合高鐵新竹站（六家線、內灣線竹中轉乘）與高鐵台南站（沙崙線）臺鐵接駁。",
           "applicationCategory": "TravelApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript. Supports modern mobile and desktop browsers.",
@@ -57,16 +58,33 @@
             "priceCurrency": "TWD"
           },
           "featureList": [
-            "台灣高鐵即時班次與到站時間查詢",
+            "2027 台灣高鐵南下與北上即時班次、到站時間查詢",
+            "一鍵前往台灣高鐵官方訂票連結",
+            "免下載安裝，支援 PWA 加入主畫面與離線查詢",
             "高鐵新竹站與臺鐵六家線、內灣線（竹中轉乘）接駁計算",
             "高鐵台南站與臺鐵沙崙線轉乘建議",
-            "臺鐵內灣線與六家線支線時刻表查詢（含平日、假日行駛標記）",
-            "離線查詢與 PWA 支援"
+            "臺鐵內灣線與六家線支線時刻表查詢（含平日、假日行駛標記）"
           ]
         },
         {
           "@type": "FAQPage",
           "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "如何查詢 2027 高鐵時刻表（南下／北上班次）？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "選擇出發日期、起點站與終點站後，系統會依方向自動列出南下或北上的高鐵車次、出發時間、抵達時間與行車時長，並可依時間或時長排序。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "高鐵時刻表查詢後如何訂票？有手機 App 或離線版嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "查詢面板內建台灣高鐵官方訂票連結，可快速前往訂票；本工具亦支援 PWA，無須至商店下載安裝即可加入手機主畫面當作高鐵時刻表查詢 App 使用，並支援快取離線查詢。"
+              }
+            },
             {
               "@type": "Question",
               "name": "如何查詢高鐵新竹站轉乘臺鐵內灣線或六家線的班次？",
